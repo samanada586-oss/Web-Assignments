@@ -1,0 +1,86 @@
+/* ===== General Page Styling ===== */
+/* element selector */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #9c3131;   /* HEX color for whole page background */
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Group Selector for Headings ===== */
+h1, h2 {
+    color: rgb(20, 60, 120);   /* RGB color for headings */
+    font-weight: bold;
+}
+
+/* element selector */
+p {
+    font-weight: lighter;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ===== Header Section ===== */
+header {
+    background-color: #dceeff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* ===== About Section (class selector) ===== */
+.about {
+    background-color: rgb(255, 245, 230);
+    padding: 25px;
+    margin: 15px;
+    border-radius: 8px;
+}
+
+.about h2 {
+    font-size: 24px;
+}
+
+/* ===== Hobbies Section (class selector) ===== */
+.hobbies {
+    background-color: #e8f7e8;
+    padding: 25px;
+    margin: 15px;
+    border-radius: 8px;
+
+    /* Background image example */
+    background-image: url('c:\Users\CM\Downloads\pexels-steve-34205959.jpg');
+    background-repeat: repeat;
+    background-size: auto;
+    background-position: top left;
+}
+
+.hobbies h2 {
+    font-size: 24px;
+}
+
+.hobbies ul {
+    font-size: 16px;
+}
+
+.hobbies li {
+    margin-bottom: 8px;
+}
+
+/* ===== Footer Section ===== */
+footer {
+    background-color: #333;
+    text-align: center;
+    padding: 12px;
+}
+
+footer p {
+    color: rgb(163, 78, 78);
+    font-size: 25px;
+}
